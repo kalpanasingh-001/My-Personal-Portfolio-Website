@@ -1,0 +1,177 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio | Web Developer</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">MyPortfolio<span>.</span></h2>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <div class="menu-btn" id="menuBtn">☰</div>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section class="home" id="home">
+        <div class="home-content">
+            <p class="welcome">HELLO, WELCOME TO MY PORTFOLIO</p>
+
+            <h1>Hi, I'm <span>Kalpana</span></h1>
+
+            <h2>I'm a <span id="typing"></span></h2>
+
+            <p>
+                I'm a passionate web development student who loves
+                creating beautiful, responsive and user-friendly websites.
+                Always learning and exploring new technologies.
+            </p>
+
+            <div class="home-buttons">
+                <a href="#projects" class="btn">View My Work</a>
+                <a href="#contact" class="btn btn-outline">Contact Me</a>
+            </div>
+        </div>
+
+        <div class="home-image">
+            <div class="profile-circle">
+                <div class="profile-icon">👨‍💻</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about section" id="about">
+        <h2 class="section-title">About <span>Me</span></h2>
+
+        <div class="about-content">
+            <div class="about-text">
+                <h3>Web Development Student</h3>
+
+                <p>
+                    Hello! I'm a web development student passionate about
+                    technology, programming and designing websites.
+
+                    I enjoy learning HTML, CSS, JavaScript and other
+                    modern technologies to build creative digital experiences.
+                </p>
+
+                <p>
+                    My goal is to become a professional full-stack developer
+                    and create useful applications that solve real-world problems.
+                </p>
+
+                <a href="#contact" class="btn">Let's Connect</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills section" id="skills">
+        <h2 class="section-title">My <span>Skills</span></h2>
+
+        <div class="skills-container">
+
+            <div class="skill-card">
+                <h3>🌐 HTML5</h3>
+                <p>Creating structured web pages.</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>🎨 CSS3</h3>
+                <p>Designing attractive and responsive websites.</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>⚡ JavaScript</h3>
+                <p>Adding interactive functionality to websites.</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>🐙 Git & GitHub</h3>
+                <p>Managing code and collaborating on projects.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects section" id="projects">
+        <h2 class="section-title">My <span>Projects</span></h2>
+
+        <div class="projects-container">
+
+            <div class="project-card">
+                <div class="project-icon">🌐</div>
+                <h3>Portfolio Website</h3>
+                <p>A personal portfolio website built using HTML, CSS and JavaScript.</p>
+                <a href="#" class="project-link">View Project →</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-icon">📝</div>
+                <h3>To-Do List</h3>
+                <p>A simple task management application using JavaScript.</p>
+                <a href="#" class="project-link">View Project →</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-icon">🧮</div>
+                <h3>Calculator</h3>
+                <p>A responsive calculator created using HTML, CSS and JavaScript.</p>
+                <a href="#" class="project-link">View Project →</a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact section" id="contact">
+        <h2 class="section-title">Contact <span>Me</span></h2>
+
+        <p class="contact-text">
+            Have a project idea or want to collaborate?
+            Feel free to get in touch!
+        </p>
+
+        <form id="contactForm">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Your Message" rows="5" required></textarea>
+
+            <button type="submit" class="btn">Send Message</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Your Name | All Rights Reserved.</p>
+        <p>Made with ❤️ using HTML, CSS & JavaScript</p>
+        <div class="social-links">
+            <a href="https://github.com/" target="_blank">GitHub</a>
+            <a href="https://linkedin.com/" target="_blank">LinkedIn</a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
